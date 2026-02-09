@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mastering English Verbs - Quiz</title>
+    <meta
+      name="description"
+      content="Aprenda o passado dos verbos regulares em inglês de forma interativa e elegante."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="background-glow"></div>
+
+    <div class="container">
+      <header>
+        <h1>English <span class="accent">Verb</span> Mastery</h1>
+        <p>Pratique o <b>Past Simple</b> dos verbos regulares e irregulares</p>
+      </header>
+
+      <main class="quiz-container">
+        <div class="progress-container">
+          <div class="progress-bar" id="progress-bar"></div>
+          <span id="progress-text">1 / 6</span>
+        </div>
+
+        <div class="card" id="quiz-card">
+          <div class="verb-display">
+            <h2 id="portuguese-verb">Trabalhar</h2>
+            <p class="base-form" id="base-verb">Work</p>
+          </div>
+
+          <div class="input-group">
+            <label for="past-input">O que é o passado?</label>
+            <input
+              type="text"
+              id="past-input"
+              placeholder="Digite o passado aqui..."
+              autocomplete="off"
+              autofocus
+            />
+          </div>
+
+          <div class="feedback" id="feedback"></div>
+
+          <button id="submit-btn" class="primary-btn">Verificar</button>
+        </div>
+
+        <div class="results hidden" id="results-screen">
+          <h2>Parabéns! 🎉</h2>
+          <p>Você completou todos os verbos!</p>
+          <div class="score-display">
+            <span id="final-score">100%</span>
+          </div>
+          <button onclick="location.reload()" class="secondary-btn">
+            Praticar Novamente
+          </button>
+        </div>
+
+        <div class="history-section" id="history-section">
+          <h3>Verbos Concluídos</h3>
+          <div class="history-list" id="history-list">
+            <!-- Items will be added here -->
+          </div>
+        </div>
+      </main>
+
+      <footer>
+        <p>&copy; 2026 English Mastery System</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

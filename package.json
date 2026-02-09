@@ -1,0 +1,13 @@
+{
+  "name": "sistema-english",
+  "version": "1.0.0",
+  "description": "Sistema para praticar verbos em inglês",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "npx live-server"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
